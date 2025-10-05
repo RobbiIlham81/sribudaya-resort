@@ -1,0 +1,47 @@
+/* * styles for booking slides */
+
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #444;
+  width: 100%;
+
+  /* Center slide text vertically */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* * End of styles for booking slides */
+
+/* swiper putra slides */
+
+.swiperPutra .swiper-wrapper {
+  margin-bottom: 2rem !important;
+}
+
+/* Swiper style for wedding package */
+
+.myWeddingPackageSwiper .swiper-wrapper,
+.myMeetingPackageSwiper .swiper-wrapper,
+.mySwimmingPackageSwiper .swiper-wrapper,
+.location-swiper .swiper-wrapper {
+  margin-bottom: 3rem !important;
+}
+
+.location-swiper .swiper-wrapper .swiper-slide {
+  background-color: #e9e4dc !important;
+  text-align: left;
+}
