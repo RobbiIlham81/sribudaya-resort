@@ -110,7 +110,7 @@ const Booking = () => {
                 <img className="" src="/images/booking/family-studio02_compressed.jpg" alt="family-studio02_compressed.jpg" />
               </SwiperSlide>
             </Swiper>
-            <div className="absolute inset-0 z-10 bg-black bg-opacity-30"></div>
+            <div className="absolute inset-0 z-10 bg-blue bg-opacity-30"></div>
             {/* Description for Hero section */}
             <div className="booking-hero-desc absolute z-30 inset-0  flex justify-center items-center text-white flex-col animate-fade-up">
               <div className="header text-center w-[85%]">
@@ -562,6 +562,23 @@ const Booking = () => {
           {/* End of Wedding package list section */}
         </div>
 
+        {/* title for Swimming pool section */}
+        <LazyDiv>
+          <div className="booking-title relative my-8 w-fit animate-fade-up">
+            <h2 className="subtitle text-left">Meeting Room</h2>
+            <h1 className="page-title">
+              Fasilitas Ruang Meeting <br /> Nyaman dan Profesional
+            </h1>
+            <span className="absolute left-0 w-1/2 -bottom-4 h-[2px] bg-blue-600"></span>
+          </div>
+        </LazyDiv>
+        {/* Swimming pool section description */}
+        <LazyDiv>
+          <div className="mb-8 w-fit animate-fade-right">
+            <p className="page-title-desc">Ruang meeting yang dilengkapi dengan alat presentasi, tata ruang yang fleksibel, serta suasana kondusif untuk mendukung kelancaran rapat, seminar, atau acara perusahaan.</p>
+          </div>
+        </LazyDiv>
+
         {/* Meeting Room Section */}
         <div className="wrapper max-w-6xl mx-auto px-4 py-8">
           <Swiper
@@ -580,74 +597,74 @@ const Booking = () => {
             className="myMeetingPackageSwiper"
           >
             <SwiperSlide className="!h-auto">
-              <div className="bg-gradient-to-br from-gray-800 to-gray-900 rounded-xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 h-full flex flex-col">
+              <div className="bg-white rounded-xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 h-full flex flex-col">
                 <div className="p-6 flex-grow flex flex-col">
                   <div className="mb-6">
                     <div className="w-12 h-1 bg-blue-500 mb-4"></div>
-                    <h3 className="text-xl md:text-2xl font-bold text-white mb-2">HALF DAY MEETING A PACKAGE</h3>
-                    <div className="text-blue-400 font-bold text-lg">IDR 150.000/PAX</div>
+                    <h3 className="text-xl md:text-2xl font-bold text-black mb-2">HALF DAY MEETING A PACKAGE</h3>
+                    <div className="text-blue-600 font-bold text-lg">IDR 150.000/PAX</div>
                   </div>
 
                   <ul className="space-y-3 mb-6 flex-grow list-none p-0 m-0">
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-check-circle" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Penggunaan ruangan:</span> 5 jam (hingga pukul 22.00 WIB)
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-mug-hot" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Coffee break:</span> 1 kali + snack
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-bottle-water" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Air mineral:</span> Gratis
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-microphone" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Sound system:</span> 2 mikrofon nirkabel
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-tv" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Smart TV:</span> 1 unit
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-wifi" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Internet:</span> Wi-Fi
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-snowflake" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Pendingin ruangan:</span> AC
                       </div>
                     </li>
@@ -671,83 +688,83 @@ const Booking = () => {
             </SwiperSlide>
 
             <SwiperSlide className="!h-auto">
-              <div className="bg-gradient-to-br from-gray-800 to-gray-900 rounded-xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 h-full flex flex-col">
+              <div className="bg-white rounded-xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 h-full flex flex-col">
                 <div className="p-6 flex-grow flex flex-col">
                   <div className="mb-6">
                     <div className="w-12 h-1 bg-blue-500 mb-4"></div>
-                    <h3 className="text-xl md:text-2xl font-bold text-white mb-2">HALF DAY MEETING B PACKAGE</h3>
-                    <div className="text-blue-400 font-bold text-lg">IDR 200.000/PAX</div>
+                    <h3 className="text-xl md:text-2xl font-bold text-black mb-2">HALF DAY MEETING B PACKAGE</h3>
+                    <div className="text-blue-600 font-bold text-lg">IDR 200.000/PAX</div>
                   </div>
 
                   <ul className="space-y-3 mb-6 flex-grow list-none p-0 m-0">
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-check-circle" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Penggunaan ruangan:</span> 5 jam (hingga pukul 22.00 WIB)
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-mug-hot" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Coffee break:</span> 1 kali
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-utensils" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Makan siang:</span> 1 kali (tanpa snack tambahan)
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-bottle-water" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Air mineral:</span> Gratis
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-microphone" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Sound system:</span> 2 mikrofon nirkabel
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-tv" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Smart TV:</span> 1 unit
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-wifi" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Internet:</span> Wi-Fi
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-snowflake" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Pendingin ruangan:</span> AC
                       </div>
                     </li>
@@ -771,83 +788,83 @@ const Booking = () => {
             </SwiperSlide>
 
             <SwiperSlide className="!h-auto">
-              <div className="bg-gradient-to-br from-gray-800 to-gray-900 rounded-xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 h-full flex flex-col">
+              <div className="bg-white rounded-xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 h-full flex flex-col">
                 <div className="p-6 flex-grow flex flex-col">
                   <div className="mb-6">
                     <div className="w-12 h-1 bg-blue-500 mb-4"></div>
-                    <h3 className="text-xl md:text-2xl font-bold text-white mb-2">HALF DAY MEETING C PACKAGE</h3>
-                    <div className="text-blue-400 font-bold text-lg">IDR 250.000/PAX</div>
+                    <h3 className="text-xl md:text-2xl font-bold text-black mb-2">HALF DAY MEETING C PACKAGE</h3>
+                    <div className="text-blue-600 font-bold text-lg">IDR 250.000/PAX</div>
                   </div>
 
                   <ul className="space-y-3 mb-6 flex-grow list-none p-0 m-0">
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-check-circle" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Penggunaan ruangan:</span> 5 jam (hingga pukul 22.00 WIB)
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-mug-hot" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Coffee break:</span> 1 kali
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-utensils" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Makan siang:</span> 1 kali + snack
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-bottle-water" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Air mineral:</span> Gratis
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-microphone" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Sound system:</span> 2 mikrofon nirkabel
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-tv" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Smart TV:</span> 1 unit
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-wifi" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Internet:</span> Wi-Fi
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-snowflake" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Pendingin ruangan:</span> AC
                       </div>
                     </li>
@@ -871,92 +888,92 @@ const Booking = () => {
             </SwiperSlide>
 
             <SwiperSlide className="!h-auto">
-              <div className="bg-gradient-to-br from-gray-800 to-gray-900 rounded-xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 h-full flex flex-col">
+              <div className="bg-white rounded-xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 h-full flex flex-col">
                 <div className="p-6 flex-grow flex flex-col">
                   <div className="mb-6">
                     <div className="w-12 h-1 bg-blue-500 mb-4"></div>
-                    <h3 className="text-xl md:text-2xl font-bold text-white mb-2">ONE DAY MEETING PACKAGE</h3>
-                    <div className="text-blue-400 font-bold text-lg">IDR 400.000/PAX</div>
+                    <h3 className="text-xl md:text-2xl font-bold text-black mb-2">ONE DAY MEETING PACKAGE</h3>
+                    <div className="text-blue-600 font-bold text-lg">IDR 400.000/PAX</div>
                   </div>
 
                   <ul className="space-y-3 mb-6 flex-grow list-none p-0 m-0">
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-check-circle" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Penggunaan ruangan:</span> 10 jam (hingga pukul 22.00 WIB)
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-mug-hot" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Coffee break:</span> 2 kali + snack
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-utensils" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Makan siang:</span> 1 kali
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-plate-wheat" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Makan malam:</span> 1 kali
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-bottle-water" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Air mineral:</span> Gratis untuk 2 kali penyajian
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-microphone" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Sound system:</span> 2 mikrofon nirkabel
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-tv" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Smart TV:</span> 1 unit
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-wifi" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Internet:</span> Wi-Fi
                       </div>
                     </li>
 
                     <li className="flex items-start">
-                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                      <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                         <FontAwesomeIcon icon="fa-solid fa-snowflake" className="text-lg" />
                       </div>
-                      <div className="text-gray-200">
+                      <div className="text-gray-800">
                         <span className="font-medium">Pendingin ruangan:</span> AC
                       </div>
                     </li>
@@ -981,7 +998,6 @@ const Booking = () => {
           </Swiper>
         </div>
         {/* End of meeting package list section */}
-
         {/* Swimming pool Section */}
         <div className="wedding-package mt-10">
           {/* title for Swimming pool section */}
@@ -1018,48 +1034,48 @@ const Booking = () => {
               className="mySwimmingPackageSwiper"
             >
               <SwiperSlide className="!h-auto">
-                <div className="bg-gradient-to-br from-gray-800 to-gray-900 rounded-xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 h-full flex flex-col">
+                <div className="bg-white rounded-xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 h-full flex flex-col">
                   <div className="p-6 flex-grow flex flex-col">
                     <div className="mb-6">
                       <div className="w-12 h-1 bg-blue-500 mb-4 mx-auto"></div>
-                      <h3 className="text-xl md:text-2xl font-bold text-white mb-2 text-center">Pool Package</h3>
-                      <div className="text-blue-400 font-bold text-2xl text-center">Rp. 100.000/person</div>
+                      <h3 className="text-xl md:text-2xl font-bold text-black mb-2 text-center">Pool Package</h3>
+                      <div className="text-blue-600 font-bold text-2xl text-center">Rp. 100.000/person</div>
                     </div>
 
                     <ul className="space-y-4 mb-6 flex-grow list-none p-0 m-0">
                       <li className="flex items-start">
-                        <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                        <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                           <FontAwesomeIcon icon="fa-solid fa-clock" className="text-lg" />
                         </div>
-                        <div className="text-gray-200">
+                        <div className="text-gray-800">
                           <span className="font-medium">Durasi:</span> Berenang selama 3 jam
                         </div>
                       </li>
 
                       <li className="flex items-start">
-                        <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                        <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                           <FontAwesomeIcon icon="fa-solid fa-towel" className="text-lg" />
                         </div>
-                        <div className="text-gray-200">
+                        <div className="text-gray-800">
                           <span className="font-medium">Handuk:</span> Gratis 1 handuk
                         </div>
                       </li>
 
                       <li className="flex items-start">
-                        <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                        <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                           <FontAwesomeIcon icon="fa-solid fa-utensils" className="text-lg" />
                         </div>
-                        <div className="text-gray-200">
+                        <div className="text-gray-800">
                           <span className="font-medium">Makanan:</span> Nasi goreng/Indomie telur/Burger
-                          <div className="text-sm text-gray-300 mt-1">*Pilih salah satu</div>
+                          <div className="text-sm text-gray-600 mt-1">*Pilih salah satu</div>
                         </div>
                       </li>
 
                       <li className="flex items-start">
-                        <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                        <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                           <FontAwesomeIcon icon="fa-solid fa-mug-hot" className="text-lg" />
                         </div>
-                        <div className="text-gray-200">
+                        <div className="text-gray-800">
                           <span className="font-medium">Minuman:</span> Teh dingin
                         </div>
                       </li>
@@ -1083,20 +1099,20 @@ const Booking = () => {
               </SwiperSlide>
 
               <SwiperSlide className="!h-auto">
-                <div className="bg-gradient-to-br from-gray-800 to-gray-900 rounded-xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 h-full flex flex-col">
+                <div className="bg-white rounded-xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 h-full flex flex-col">
                   <div className="p-6 flex-grow flex flex-col">
                     <div className="mb-6">
                       <div className="w-12 h-1 bg-blue-500 mb-4 mx-auto"></div>
-                      <h3 className="text-xl md:text-2xl font-bold text-white mb-2 text-center">Pool Regular</h3>
-                      <div className="text-blue-400 font-bold text-2xl text-center">Rp. 70.000/person</div>
+                      <h3 className="text-xl md:text-2xl font-bold text-black mb-2 text-center">Pool Regular</h3>
+                      <div className="text-blue-600 font-bold text-2xl text-center">Rp. 70.000/person</div>
                     </div>
 
                     <ul className="space-y-4 mb-6 flex-grow list-none p-0 m-0">
                       <li className="flex items-start">
-                        <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                        <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                           <FontAwesomeIcon icon="fa-solid fa-person-swimming" className="text-lg" />
                         </div>
-                        <div className="text-gray-200">
+                        <div className="text-gray-800">
                           <span className="font-medium">Aktivitas:</span> Berenang saja selama 3 jam
                         </div>
                       </li>
@@ -1120,22 +1136,22 @@ const Booking = () => {
               </SwiperSlide>
 
               <SwiperSlide className="!h-auto">
-                <div className="bg-gradient-to-br from-gray-800 to-gray-900 rounded-xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 h-full flex flex-col">
+                <div className="bg-white rounded-xl overflow-hidden shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1 h-full flex flex-col">
                   <div className="p-6 flex-grow flex flex-col">
                     <div className="mb-6">
                       <div className="w-12 h-1 bg-blue-500 mb-4 mx-auto"></div>
-                      <h3 className="text-xl md:text-2xl font-bold text-white mb-2 text-center">Pendamping</h3>
-                      <div className="text-blue-400 font-bold text-2xl text-center">Rp. 50.000/person</div>
+                      <h3 className="text-xl md:text-2xl font-bold text-black mb-2 text-center">Pendamping</h3>
+                      <div className="text-blue-600 font-bold text-2xl text-center">Rp. 50.000/person</div>
                     </div>
 
                     <ul className="space-y-4 mb-6 flex-grow list-none p-0 m-0">
                       <li className="flex items-start">
-                        <div className="flex-shrink-0 mt-1 mr-3 text-blue-400">
+                        <div className="flex-shrink-0 mt-1 mr-3 text-blue-600">
                           <FontAwesomeIcon icon="fa-solid fa-user-group" className="text-lg" />
                         </div>
-                        <div className="text-gray-200">
+                        <div className="text-gray-800">
                           <span className="font-medium">Peran:</span> Mendampingi saja di area kolam
-                          <div className="text-sm text-gray-300 mt-1">*Tidak boleh berenang</div>
+                          <div className="text-sm text-gray-600 mt-1">*Tidak boleh berenang</div>
                         </div>
                       </li>
                     </ul>
